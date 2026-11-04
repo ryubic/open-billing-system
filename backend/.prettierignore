@@ -1,0 +1,21 @@
+/.vscode
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Lockfiles
+package-lock.json
+
+# Env and local data
+.env
+.env.*
+mongo-data/
+uploads/
+
+# Logs
+*.log
